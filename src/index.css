@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #fff9ec;
+  --color-surface-bright: #fff9ec;
+  --color-surface-container: #f5edda;
+  --color-surface-container-high: #efe8d4;
+  --color-surface-container-highest: #e9e2cf;
+  
+  --color-primary: #6d5e00;
+  --color-primary-container: #ffdf00;
+  --color-primary-shadow: #d97706;
+  
+  --color-secondary: #0060a8;
+  --color-secondary-container: #0094fd;
+  --color-secondary-shadow: #004880;
+  
+  --color-tertiary: #a04100;
+  --color-tertiary-container: #ffd7c6;
+  --color-tertiary-shadow: #a74400;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-error-shadow: #93000a;
+
+  --animate-press-3d: press-3d 0.1s ease-in-out forwards;
+}
+
+@layer components {
+  .btn-3d-yellow {
+    @apply relative bg-primary-container text-primary font-bold rounded-xl border-b-4 border-primary-shadow active:top-[2px] active:border-b-0 transition-all;
+  }
+  
+  .btn-3d-blue {
+    @apply relative bg-secondary-container text-white font-bold rounded-xl border-b-4 border-secondary-shadow active:top-[2px] active:border-b-0 transition-all;
+  }
+
+  .btn-3d-white {
+    @apply relative bg-white text-primary font-bold rounded-xl border-b-4 border-surface-container-highest active:top-[2px] active:border-b-0 transition-all;
+  }
+
+  .bento-card {
+    @apply bg-white rounded-3xl p-6 shadow-[0_8px_24px_-4px_rgba(109,94,0,0.1)] border-b-4 border-transparent transition-all hover:scale-[1.02];
+  }
+}
+
+body {
+  @apply bg-surface text-primary font-sans antialiased selection:bg-primary-container;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
